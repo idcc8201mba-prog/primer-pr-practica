@@ -1,6 +1,6 @@
 # First PR Practice
 
-This repositorry is a small practice project for learning the Pull Request workflow on GitHub.
+This repository is a small practice project for learning the Pull Request workflow on GitHub.
 
 ## Goal
 
